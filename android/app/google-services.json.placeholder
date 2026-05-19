@@ -1,0 +1,33 @@
+{
+  "_INSTRUCTIONS_": "Replace this file with your actual google-services.json from Firebase Console.",
+  "_STEPS_": [
+    "1. Go to https://console.firebase.google.com",
+    "2. Create a new project named 'suraksha-setu'",
+    "3. Add an Android app with package name: com.example.suraksha_setu",
+    "4. Download google-services.json",
+    "5. Place it at: android/app/google-services.json",
+    "6. Delete this placeholder file"
+  ],
+  "project_info": {
+    "project_number": "YOUR_PROJECT_NUMBER",
+    "project_id": "suraksha-setu",
+    "storage_bucket": "suraksha-setu.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "YOUR_MOBILESDK_APP_ID",
+        "android_client_info": {
+          "package_name": "com.example.suraksha_setu"
+        }
+      },
+      "api_key": [{"current_key": "YOUR_API_KEY"}],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
